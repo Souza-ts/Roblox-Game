@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox - Plataforma de Experiências Imersivas</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="src/css/components/categories.css">
+    <link rel="stylesheet" href="src/css/components/footer.css">
+    <link rel="stylesheet" href="src/css/components/games.css">
+    <link rel="stylesheet" href="src/css/components/header.css">
+    <link rel="stylesheet" href="src/css/components/hero.css">
+    <link rel="stylesheet" href="src/css/layout/responsive.css">
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="mainHeader">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-cube"></i>
+                <span>Roblox</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#" class="nav-link active" data-section="home">Início</a>
+                <a href="#" class="nav-link" data-section="discover">Descobrir</a>
+                <a href="#" class="nav-link" data-section="profile">Perfil</a>
+                <a href="#" class="nav-link" data-section="messages">Mensagens</a>
+                <a href="#" class="nav-link" data-section="groups">Grupos</a>
+                <a href="#" class="nav-link" data-section="avatar">Avatar</a>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Pesquisar experiências...">
+                    <div class="search-results" id="searchResults"></div>
+                </div>
+                <button class="btn btn-outline" id="loginBtn">Entrar</button>
+                <button class="btn btn-primary" id="signupBtn">Cadastrar</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="mainContent">
+        <!-- Hero Section -->
+        <section class="hero" id="heroSection">
+            <div class="hero-content">
+                <h1>Imagina. Cria. Joga.</h1>
+                <p>Junte-se a uma comunidade global de criadores e jogadores em uma plataforma de experiências imersivas.</p>
+                
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" id="createBtn">Começar a Criar</button>
+                    <button class="btn btn-outline" id="exploreBtn">Explorar Jogos</button>
+                </div>
+                
+                <div class="floating-cards">
+                    <div class="floating-card">
+                        <i class="fas fa-users"></i>
+                        <h3>Comunidade</h3>
+                        <p>Milhões de jogadores ativos</p>
+                    </div>
+                    <div class="floating-card">
+                        <i class="fas fa-gamepad"></i>
+                        <h3>Experiências</h3>
+                        <p>Milhares de jogos únicos</p>
+                    </div>
+                    <div class="floating-card">
+                        <i class="fas fa-paint-brush"></i>
+                        <h3>Criação</h3>
+                        <p>Ferramentas poderosas</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Games Section -->
+        <section class="section" id="popularGames">
+            <div class="section-header">
+                <h2 class="section-title">Experiências Populares</h2>
+                <a href="#" class="view-all" id="viewAllPopular">
+                    Ver Todos <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <div class="games-grid" id="popularGamesGrid">
+                <!-- Games will be loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="section" id="categoriesSection">
+            <div class="section-header">
+                <h2 class="section-title">Categorias</h2>
+            </div>
+            
+            <div class="categories" id="categoriesList">
+                <!-- Categories will be loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- Recommended Games Section -->
+        <section class="section" id="recommendedGames">
+            <div class="section-header">
+                <h2 class="section-title">Recomendados para Você</h2>
+                <a href="#" class="view-all" id="viewAllRecommended">
+                    Ver Mais <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            
+            <div class="games-grid" id="recommendedGamesGrid">
+                <!-- Games will be loaded dynamically -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="mainFooter">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Roblox</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Sobre Nós</a></li>
+                    <li><a href="#">Carreiras</a></li>
+                    <li><a href="#">Notícias</a></li>
+                    <li><a href="#">Investidores</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Recursos</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Desenvolvedores</a></li>
+                    <li><a href="#">Documentação</a></li>
+                    <li><a href="#">Roblox Studio</a></li>
+                    <li><a href="#">Educação</a></li>
+                    <li><a href="#">Segurança</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Suporte</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Central de Ajuda</a></li>
+                    <li><a href="#">Status do Serviço</a></li>
+                    <li><a href="#">Contato</a></li>
+                    <li><a href="#">Reportar Problema</a></li>
+                    <li><a href="#">Política de Privacidade</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Siga-nos</h3>
+                <p>Conecte-se conosco nas redes sociais</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2023 Roblox Corporation. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="src/js/components/auth.js"></script>
+    <script src="src/js/components/games.js"></script>
+    <script src="src/js/components/header.js"></script>
+    <script src="src/js/components/search.js"></script>
+    <script src="src/js/utils/animations.js"></script>
+    <script src="src/js/utils/helpers.js"></script>
+    <script src="src/js/app.js"></script>
+</body>
+</html>

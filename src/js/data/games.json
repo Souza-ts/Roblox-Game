@@ -1,0 +1,57 @@
+{
+  "games": [
+    {
+      "id": 1,
+      "title": "Adventure Islands",
+      "creator": "AdventureStudio",
+      "description": "Explore ilhas misteriosas cheias de segredos e aventuras emocionantes.",
+      "players": 12400,
+      "rating": 94,
+      "category": "adventure",
+      "tags": ["aventura", "exploração", "mistério"],
+      "createdAt": "2023-01-15",
+      "updatedAt": "2023-10-20"
+    },
+    {
+      "id": 2,
+      "title": "Racing Extreme",
+      "creator": "SpeedMasters",
+      "description": "Corridas de alta velocidade em pistas desafiadoras.",
+      "players": 8700,
+      "rating": 89,
+      "category": "racing",
+      "tags": ["corrida", "velocidade", "competição"],
+      "createdAt": "2023-02-10",
+      "updatedAt": "2023-09-15"
+    },
+    {
+      "id": 3,
+      "title": "Mystery Mansion",
+      "creator": "PuzzleCraft",
+      "description": "Resolva quebra-cabeças em uma mansão assombrada.",
+      "players": 15200,
+      "rating": 96,
+      "category": "puzzle",
+      "tags": ["mistério", "quebra-cabeça", "terror"],
+      "createdAt": "2023-03-05",
+      "updatedAt": "2023-11-01"
+    }
+  ],
+  "categories": [
+    {
+      "id": "all",
+      "name": "Todos",
+      "icon": "fas fa-globe"
+    },
+    {
+      "id": "adventure",
+      "name": "Aventura",
+      "icon": "fas fa-mountain"
+    },
+    {
+      "id": "racing",
+      "name": "Corrida",
+      "icon": "fas fa-flag-checkered"
+    }
+  ]
+}
